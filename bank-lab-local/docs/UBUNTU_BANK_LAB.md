@@ -1,6 +1,6 @@
 # Bank lab on an Oracle Ubuntu server
 
-This walkthrough starts the bank website as a private preparation prototype. It provides the bank/API, synthetic accounts, protected vault, health check, and operator reset. It does not yet provide the core, Red/Blue agents, event routing, referee, or judge arena described in [Diego's role packet](roles/DIEGO_CORE_LAB.md).
+This walkthrough starts the bank website as a private preparation prototype. It provides the bank/API, synthetic accounts, protected vault, health check, and operator reset. It does not yet provide the core, Red/Blue agents, event routing, referee, or judge arena planned for the full cyber range.
 
 The first milestone is a working baseline that you can start, verify, stop, and reset reproducibly. The controlled vulnerability variants are the next milestone.
 

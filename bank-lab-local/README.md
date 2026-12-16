@@ -1,20 +1,16 @@
-# Heist Range (working title)
+# Bank Lab (RowdyHacks 2026 prep)
 
-An adaptive Red Team vs. Blue Team cyber range for RowdyHacks 2026, built around a fictional bank and a protected vault.
+An isolated, resettable fictional bank website built as the target for a Red Team vs. Blue Team cyber range, with an opt-in SQL injection training scenario and a local request monitor.
 
-**Status:** Planning foundation plus a bank website preparation prototype. The integrated contest and final demo will be built during the hackathon. The project name and arena implementation remain open for the team to decide.
+**Status:** Preparation prototype. The bank website, API, synthetic accounts, vault authorization, SQLi training variant and request monitor are built; the Red/Blue agents and referee were developed separately.
 
 ## Start here
 
-- [Repository agent instructions](AGENTS.md) — project boundaries, safety rules, owners, and current checks.
 - [Ubuntu bank walkthrough](docs/UBUNTU_BANK_LAB.md) — install Docker, transfer the prototype, configure credentials, start/reset the bank, and open it through SSH.
 - [Local Docker Desktop walkthrough](docs/LOCAL_DOCKER_DESKTOP.md) — run an independent bank copy on Windows for isolated development.
 - [Project brief](docs/PROJECT_BRIEF.md) — objective, first mission, scope, and non-goals.
 - [Architecture](docs/ARCHITECTURE.md) — system boundaries, control flow, and information separation.
-- [Team brief](docs/TEAM_BRIEF.md) — copy-ready project message for Discord.
-- [Role packets](docs/roles/README.md) — responsibilities, preparation, event work, and acceptance checks.
 - [Integration contracts](docs/INTEGRATION_CONTRACTS.md) — draft task, handoff, event, target, and referee records.
-- [Hackathon plan](docs/HACKATHON_PLAN.md) — pre-event preparation and event build sequence.
 - [Evaluation plan](docs/EVALUATION_PLAN.md) — safe, evidence-based iteration criteria.
 - [References](docs/REFERENCES.md) — learning and verification resources.
 - [Decision log](docs/DECISIONS.md) — confirmed choices and open questions.
@@ -34,14 +30,9 @@ The first mission must preserve legitimate bank access and distinguish attempted
 - Keep automatic Blue responses narrow and reversible; review broader changes and retest fixes.
 - Label fixture and live events accurately. The arena must reflect recorded activity.
 
-## Team ownership
+## Team
 
-- **Joseph — Red Team:** Scout and Operator roles; exploration, evidence, and adaptive task handoff.
-- **Aaron — Blue Team:** Extend the existing Blue implementation into monitoring and bounded response, preserving tested behavior.
-- **Diego — Core and bank lab:** Control plane, registered target boundary, resettable fictional bank website/API, and independent referee.
-- **Omar — Arena:** Judge-facing event and agent view. A 3D bank with 2D agents is the starting visual direction; component layout and technology are proposals, not mandates.
-
-Start with two specialist agents per side. Expand the roster and vulnerability catalog only after the vault mission works end to end.
+Built by a four-person team: Joseph (Red Team), Aaron (Blue Team), Diego (core platform and bank lab) and Omar (arena).
 
 ## Bank website prototype
 
